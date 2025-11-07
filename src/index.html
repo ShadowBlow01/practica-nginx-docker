@@ -1,0 +1,39 @@
+@'
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Nginx + Docker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Hola Mundo desde Nginx + Docker!</h1>
+        <p>Esta página es servida por Nginx en un contenedor Docker</p>
+        <p>Práctica realizada por: Rony Miguel</p>
+        <p>🚀 Funcionando con Docker Compose</p>
+    </div>
+</body>
+</html>
+'@ | Out-File -FilePath "src/index.html" -Encoding utf8
